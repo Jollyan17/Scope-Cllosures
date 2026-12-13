@@ -13,3 +13,24 @@
 // 15
 
 // your code
+function makeStepCounter(step) {
+  let number = 0; 
+
+  return function () {
+    number += step; 
+    return number;
+  };
+}
+
+const byFive = makeStepCounter(5); 
+const byTwo = makeStepCounter(2);  
+
+console.log(byFive()); 
+console.log(byFive()); 
+console.log(byTwo());  
+console.log(byFive()); 
+
+// 5
+// 10
+// 2
+// 15

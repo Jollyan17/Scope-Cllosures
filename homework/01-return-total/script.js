@@ -8,8 +8,8 @@
 // 7
 
 function addItems() {
-  const total = 3 + 4;
+  const total = 3 + 4; 
+  return total;        
 }
-
-addItems();
-console.log(total);
+console.log(addItems()); 
+// 7

@@ -11,9 +11,9 @@
 let title = "Shop";
 
 function getSaleTitle() {
-  title = "Sale";
+  let title = "Sale"; 
   return title;
 }
 
-console.log(getSaleTitle());
-console.log(title);
+console.log(getSaleTitle()); 
+console.log(title);          

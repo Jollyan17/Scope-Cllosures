@@ -13,3 +13,24 @@
 // ["Milk", "Bread"]
 
 // your code
+function makeList() {
+  const items = [];
+
+  return {
+    add: (item) => { items.push(item); },
+    count: () => items.length,
+    getAll: () => items.slice(),
+  };
+}
+
+const list = makeList();
+
+list.add("Milk");
+list.add("Bread");
+console.log(list.count());
+
+const copy = list.getAll();
+copy.push("Eggs");
+
+console.log(list.count());
+console.log(list.getAll());

@@ -10,3 +10,14 @@
 // 15
 
 // your code
+const makeMultiplier = (factor) => {
+  return (number) => {
+    return number * factor;
+  };
+};
+
+const double = makeMultiplier(2); 
+const triple = makeMultiplier(3); 
+
+console.log(double(5)); 
+console.log(triple(5)); 

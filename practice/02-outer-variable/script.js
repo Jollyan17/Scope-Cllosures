@@ -9,6 +9,14 @@
 // 90
 // 80
 
-let discount = 0.1;
+let discount = 0.1;  //10%
 
 // your code
+
+function priceWithDiscount(price) {
+  return price - discount * price;
+}
+
+console.log(priceWithDiscount(100)); //90
+discount = 0.2; //20%
+console.log(priceWithDiscount(100)); //80

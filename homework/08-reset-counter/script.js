@@ -11,3 +11,22 @@
 // 10
 
 // your code
+
+function createCounter(start) {
+  let value = start;
+
+  return {
+    increment: () => ++value,
+    reset: () => { value = start; },
+    getValue: () => value,
+  };
+}
+
+const counter = createCounter(10);
+
+counter.increment();
+counter.increment();
+console.log(counter.getValue());
+
+counter.reset();
+console.log(counter.getValue());

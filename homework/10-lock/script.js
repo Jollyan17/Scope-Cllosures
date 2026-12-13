@@ -14,3 +14,27 @@
 // Locked
 
 // your code
+function makeLock(code) {
+  let wrongCount = 0;
+
+  return function tryCode(attempt) {
+    if (wrongCount >= 3) {
+      return "Locked";
+    }
+
+    if (attempt === code) {
+      return "Open";
+    }
+
+    wrongCount++;
+    return "Wrong";
+  };
+}
+
+const tryCode = makeLock("1234");
+
+console.log(tryCode("1111"));
+console.log(tryCode("1234"));
+console.log(tryCode("2222"));
+console.log(tryCode("3333"));
+console.log(tryCode("1234"));

@@ -11,3 +11,19 @@
 const sayHi = () => console.log("Hi!");
 
 // your code
+function once(callback) {
+  let flag = true; 
+
+  return function () {
+    if (flag) {
+      flag = false; 
+      return callback();
+    }
+  };
+}
+
+const runOnce = once(sayHi);
+
+runOnce(); 
+runOnce(); 
+runOnce(); 

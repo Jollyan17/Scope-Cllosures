@@ -20,3 +20,14 @@ function makeCounter() {
 }
 
 // your code
+const a = makeCounter(); 
+const b = makeCounter(); 
+
+console.log(`A: ${a()}`); 
+console.log(`A: ${a()}`); 
+console.log(`B: ${b()}`); 
+console.log(`A: ${a()}`); 
+// A: 1
+// A: 2
+// B: 1
+// A: 3
